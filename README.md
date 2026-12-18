@@ -5,10 +5,10 @@ I help get new **GMP pharmaceutical manufacturing systems** ready for production
 Open to automation, MES and commissioning & qualification roles in pharma and life sciences in the Netherlands.
 
 **What I work with**
-- **MES & plant systems:** PAS-X MES, ThinManager, versiondog/Octoplant, production HMI hosts, vCenter/vSphere, PostgreSQL
-- **OT networks & security:** IP/port and firewall rule verification, AlgoSec, VLAN/IP cross-referencing, switch-port checks, Splunk, Carbon Black, MOVEit
-- **Commissioning & validation:** SAT support, IV, discrepancy tracking and retest, IT design specifications, GMP, GxP, GAMP 5
-- **Controls:** PLC fundamentals (I/O, 4–20 mA, DI/DO, AI/AO); familiar with Siemens TIA Portal, WinCC Unified, PROFINET
+- **MES & plant systems:** Werum PAS-X MES (test coverage), ThinManager, Octoplant/versiondog backups, AVEVA PI over OPC UA, production HMI hosts, vCenter/vSphere, PostgreSQL
+- **OT networks & security:** IP/port and firewall rule verification, AlgoSec, VLAN/IP cross-referencing, switch-port checks, Splunk, PowerShell, Active Directory, Carbon Black, MOVEit
+- **Commissioning & validation:** IT Power-On, SAT, IV, discrepancy tracking and retest, IT design specifications, GMP, GxP, GAMP 5
+- **Controls & devices:** Siemens TIA Portal V18/V20, Startdrive, WinCC Unified (installation, offline project verification, backups); B&R Automation Studio; KUKA, SICK, Cognex, Festo; PLC fundamentals (I/O, 4–20 mA, DI/DO, AI/AO)
 - **Software:** Python, pandas, SQL, Power BI, Git, local LLMs (Ollama), retrieval-augmented generation
 
 **Projects**
