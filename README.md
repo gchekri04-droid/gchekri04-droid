@@ -2,7 +2,7 @@
 
 I help get new **GMP pharmaceutical manufacturing systems** ready for production: site acceptance testing (SAT), installation verification (IV), and proving that plant networks and firewall rules work before handover. I also build **Python tools** that turn plant data into clear action.
 
-Open to automation, MES and commissioning & qualification roles in pharma and life sciences in the Netherlands.
+Open to automation, MES and commissioning & qualification roles in pharma and life sciences worldwide, and open to relocation.
 
 **What I work with**
 - **MES & plant systems:** Werum PAS-X MES (test coverage), ThinManager, Octoplant/versiondog backups, AVEVA PI over OPC UA, production HMI hosts, vCenter/vSphere, PostgreSQL
